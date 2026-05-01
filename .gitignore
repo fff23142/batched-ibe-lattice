@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Node
+node_modules/
+
+# Claude Code
+.claude/
+
+# Office temp files
+~$*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Junk
+1.zip
+
+# Reference (not my code)
+teacher/
+
+# Test suite
+test/
+
+# Distribution
+*.egg-info/
+dist/
+build/
