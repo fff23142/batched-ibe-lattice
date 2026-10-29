@@ -6,11 +6,7 @@
 
 ## 参考文献
 
-> Xiong S, Zhang Y, Chen J. Efficient Batched IBE from Lattices in the Standard Model[C]// CRYPTO 2025. LNCS, vol 16002. Springer, Cham, 2025: 69-100.
-
-GB/T 7714 格式：
-
-> 熊赛斯, 张毅坚, 陈洁. 基于格的高效批量身份基加密方案[J]. 计算机学报, 2025.
+> Xiong S, Zhang Y, Chen J. Efficient Batched IBE from Lattices in the Standard Model[J]. IACR Communications in Cryptology, 2026, 3(2): cc3-2-3. DOI: 10.62056/aksude-3.
 
 ## 文件结构
 
